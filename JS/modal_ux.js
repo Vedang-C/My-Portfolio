@@ -19,7 +19,7 @@ const uxProjects = {
   },
   "postnordux": {
     title: "UI/UX Design Internship",
-    img: "images/internship.jpg",
+    img: "images/postnordlogo.png",
     tags: ["UI/UX", "UX Research", "Wireframing", "Prototyping", "Usability Testing", "UX Content Writing", "Figma", "Miro"],
     time: "Mar - May 2026",
     desc: "A professional UX internship project focused on improving a digital service through research, interaction design, prototyping and usability testing.",
