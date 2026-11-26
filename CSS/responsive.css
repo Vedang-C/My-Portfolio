@@ -308,3 +308,85 @@
   }
 
 }
+
+
+/* HERO RESPONSIVENESS */
+
+@media (max-width: 1024px) {
+    .hero-container {
+        padding: 50px;
+        gap: 25px;
+    }
+
+    .hero-content h1 {
+        font-size: 2.6rem;
+    }
+
+    .hero-content h2 {
+        font-size: 1.7rem;
+    }
+
+    .hero-visual {
+        transform: scale(0.9);
+    }
+}
+
+@media (max-width: 768px) {
+    .hero-container {
+        flex-direction: column;
+        justify-content: center;
+        text-align: center;
+        padding: 60px 25px 30px;
+        gap: 10px;
+        min-height: auto;
+    }
+
+    .hero-content {
+        width: 100%;
+    }
+
+    .hero-content h1 {
+        font-size: 2.3rem;
+    }
+
+    .hero-content h2 {
+        font-size: 1.5rem;
+    }
+
+    .hero-content p {
+        margin: 0 auto;
+        font-size: 1rem;
+    }
+
+    .hero-visual {
+        width: 100%;
+        max-width: 450px;
+        height: 360px;
+        transform: scale(0.85);
+        margin-top: -5px;
+    }
+}
+
+@media (max-width: 480px) {
+    .hero-container {
+        padding: 50px 20px 20px;
+    }
+
+    .hero-content h1 {
+        font-size: 2rem;
+    }
+
+    .hero-content h2 {
+        font-size: 1.3rem;
+    }
+
+    .hero-content p {
+        font-size: 0.95rem;
+    }
+
+    .hero-visual {
+        transform: scale(0.72);
+        transform-origin: top center;
+        margin-bottom: -65px;
+    }
+}
