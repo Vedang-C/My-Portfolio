@@ -500,15 +500,7 @@ body {
 /* Header */
 body.eatscape-page .process-header {
     margin-bottom: 35px;
-}
-
-body.eatscape-page .process-eyebrow {
-    color: #a78bfa;
-    font-size: 0.9rem;
-    font-weight: 600;
-    letter-spacing: 1.5px;
-    text-transform: uppercase;
-    margin-bottom: 10px;
+    text-align: center;
 }
 
 /* Subsection headings */
@@ -610,6 +602,23 @@ body.eatscape-page .testing-image img {
 body.eatscape-page .testing-results-grid {
     margin-top: 25px;
     margin-bottom: 25px;
+}
+
+/* Final reflection takeaway */
+body.eatscape-page .reflection-takeaway {
+    margin-top: 30px;
+}
+
+body.eatscape-page .reflection-takeaway h3 {
+    font-size: 1.3rem;
+    color: #ffffff;
+    margin-top: 0;
+    margin-bottom: 8px;
+}
+
+body.eatscape-page .reflection-takeaway p {
+    margin-top: 0;
+    margin-bottom: 0;
 }
 
 /* Responsive adjustments */
