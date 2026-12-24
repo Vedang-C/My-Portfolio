@@ -1450,3 +1450,106 @@ body.sweatzone-page .sweatzone-link-buttons a:hover {
     width: 100%;
   }
 }
+
+
+/* =========================================
+   SWEATZONE - FLEXIBLE IMAGE DISPLAY
+   Preserves original screenshot proportions
+========================================= */
+
+/* General image behaviour */
+body.sweatzone-page .sweatzone-image-single img,
+body.sweatzone-page .sweatzone-wireframe-grid img,
+body.sweatzone-page .sweatzone-design-images img,
+body.sweatzone-page .sweatzone-highfi-grid img,
+body.sweatzone-page .sweatzone-feature > img,
+body.sweatzone-page .sweatzone-before-after img {
+    display: block;
+    width: 100%;
+    height: auto;
+    max-width: 100%;
+    object-fit: contain;
+    object-position: center;
+    margin-left: auto;
+    margin-right: auto;
+    box-sizing: border-box;
+}
+
+/* SITEMAP */
+body.sweatzone-page .sweatzone-image-single {
+    align-items: start;
+}
+
+body.sweatzone-page .sweatzone-image-single img {
+    max-height: 480px;
+}
+
+/* LOW-FIDELITY WIREFRAMES */
+body.sweatzone-page .sweatzone-wireframe-grid {
+    align-items: start;
+}
+
+body.sweatzone-page .sweatzone-wireframe-grid img {
+    max-height: 360px;
+}
+
+/* DESIGN SYSTEM IMAGES */
+body.sweatzone-page .sweatzone-design-images {
+    align-items: start;
+}
+
+body.sweatzone-page .sweatzone-design-images img {
+    max-height: 420px;
+}
+
+/* HIGH-FIDELITY SCREENS */
+body.sweatzone-page .sweatzone-highfi-grid {
+    align-items: start;
+}
+
+body.sweatzone-page .sweatzone-highfi-grid img {
+    max-height: 440px;
+}
+
+/* DEVELOPMENT FEATURE IMAGES */
+body.sweatzone-page .sweatzone-feature > img {
+    max-height: 340px;
+    padding: 10px;
+}
+
+/* BEFORE AND AFTER / ITERATION IMAGES */
+body.sweatzone-page .sweatzone-before-after {
+    align-items: start;
+}
+
+body.sweatzone-page .sweatzone-before-after img {
+    max-height: 380px;
+}
+
+/* MOBILE IMAGE ADJUSTMENTS */
+@media (max-width: 560px) {
+
+    body.sweatzone-page .sweatzone-image-single img {
+        max-height: 420px;
+    }
+
+    body.sweatzone-page .sweatzone-wireframe-grid img {
+        max-height: 300px;
+    }
+
+    body.sweatzone-page .sweatzone-design-images img {
+        max-height: 360px;
+    }
+
+    body.sweatzone-page .sweatzone-highfi-grid img {
+        max-height: 360px;
+    }
+
+    body.sweatzone-page .sweatzone-feature > img {
+        max-height: 300px;
+    }
+
+    body.sweatzone-page .sweatzone-before-after img {
+        max-height: 340px;
+    }
+}
